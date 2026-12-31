@@ -1,0 +1,10 @@
+{
+  "blocks": [
+    { "type": "title", "text": "회의록" },
+    { "type": "para", "text": "일시: 2027년 1월 5일" },
+    { "type": "heading", "text": "1. 논의 내용" },
+    { "type": "bullets", "items": ["첫째 안건", "둘째 안건"] },
+    { "type": "heading", "text": "2. 할 일" },
+    { "type": "table", "header": true, "rows": [["할 일", "담당"], ["자료 정리", "미정"]] }
+  ]
+}

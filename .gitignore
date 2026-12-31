@@ -1,0 +1,11 @@
+# 비밀번호·키
+.env
+*.key
+*.pem
+
+# 임시 파일
+~$*
+Thumbs.db
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
